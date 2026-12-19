@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:exported="false"
+        android:icon="@drawable/ic_shortcut_expand"
+        android:shortcutDisabledMessage="@string/shortcut_disabled"
+        android:shortcutId="quick_expand"
+        android:shortcutLongLabel="@string/shortcut_expand_long"
+        android:shortcutShortLabel="@string/shortcut_expand_short">
+        <intent
+            android:action="com.memexpand.full.action.QUICK_EXPAND"
+            android:targetClass="com.memexpand.full.MainActivity"
+            android:targetPackage="com.memexpand.full" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:exported="false"
+        android:icon="@drawable/ic_shortcut_release"
+        android:shortcutDisabledMessage="@string/shortcut_disabled"
+        android:shortcutId="quick_release"
+        android:shortcutLongLabel="@string/shortcut_release_long"
+        android:shortcutShortLabel="@string/shortcut_release_short">
+        <intent
+            android:action="com.memexpand.full.action.QUICK_RELEASE"
+            android:targetClass="com.memexpand.full.MainActivity"
+            android:targetPackage="com.memexpand.full" />
+    </shortcut>
+</shortcuts>

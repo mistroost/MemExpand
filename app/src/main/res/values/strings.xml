@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">内存扩容</string>
+    <string name="device_admin_description">用于扫描手机剩余内存、把存储占用扩大至 100%，并在桌面上保护本应用不被直接卸载。</string>
+
+    <string name="shortcut_expand_short">立即扩容</string>
+    <string name="shortcut_expand_long">扫描剩余内存并扩容到 100%</string>
+    <string name="shortcut_release_short">释放空间</string>
+    <string name="shortcut_release_long">释放扩容占用的空间，恢复原状</string>
+    <string name="shortcut_disabled">请先打开一次应用</string>
+</resources>
